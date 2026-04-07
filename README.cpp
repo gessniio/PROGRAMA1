@@ -104,9 +104,12 @@ Después de este programa puedes avanzar a:
 * Ciclos (`for`, `while`)
 * Funciones
 
+    
 ---
 
 ## 👨‍💻 Autor
 
 **Marvin Valdez**
+Ingeniero en Sistemas, Electronica y Electromecanica | Redes | Ciberseguridad | IA
 
+---
